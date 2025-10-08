@@ -1,12 +1,41 @@
-# React + Vite
+# React Router App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and structured React application demonstrating client-side routing using React Router DOM (v6). The project includes multiple pages such as Home, About, Dashboard, and dynamic routes with parameters, along with a reusable navigation bar.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1. Single Page Application (SPA) using React Router
 
-## Expanding the ESLint configuration
+2. Reusable Navbar component across all routes
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Nested Routing (Dashboard → Courses, Mock Tests, Reports)
+
+4. Dynamic Routing with URL parameters (e.g., /student/:id)
+
+5. Custom 404 Not Found page for unmatched routes
+
+6. Component-based architecture for easy scalability
+
+
+## Folder Structure
+
+project-root/
+│
+├── src/
+│   ├── components/
+│   │   ├── About.jsx
+│   │   ├── Courses.jsx
+│   │   ├── Dashboard.jsx
+│   │   ├── Home.jsx
+│   │   ├── MockTest.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── NotFound.jsx
+│   │   ├── ParamsComp.jsx
+│   │   └── Reports.jsx
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── package.json
+└── README.md
